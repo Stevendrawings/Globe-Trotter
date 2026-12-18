@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Globe Trotter — Carnets de voyage</title>
+<meta name="description" content="Quatre carnets de voyage entre cascades d’Islande, dunes du Maroc, crêtes de Madère et ports de Norvège.">
+<link rel="stylesheet" href="styles.css">
+<script defer src="site.js"></script>
+</head>
+<body id="accueil">
+<header><a class="brand" href="#accueil"><svg width="37" height="37" viewBox="0 0 40 40" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="20" cy="20" r="18"/><ellipse cx="20" cy="20" rx="9" ry="18"/><path d="M2 20H38M5 10Q20 16 35 10M5 30Q20 24 35 30"/></svg>Globe Trotter</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="#carnets">Destinations</a><a href="#sac">Préparer son voyage</a><a href="#contact">Contact →</a></nav></header>
+<main>
+<section class="hero" aria-label="À la une">
+<img id="cover" src="img/6.webp" alt="">
+<div aria-live="polite"><small id="tag"></small><h1></h1><p id="lead"></p>
+<button class="cta" id="read">Lire le carnet <span>→</span></button></div>
+<div class="bar"><small id="count"></small><div><button aria-label="Destination précédente">←</button> <button aria-label="Destination suivante">→</button></div></div>
+</section>
+<section id="carnets"><small>01 / Destinations</small><h2>Carnets de voyage</h2><div class="grid"></div></section>
+<section id="sac" class="split"><div><small>02 / Avant de partir</small><h2>Dans mon sac</h2><p>Cochez les essentiels au fil de vos préparatifs. Votre liste reste sur cet appareil si le navigateur autorise le stockage local.</p><strong id="score" aria-live="polite"></strong></div>
+<div class="list">
+<label><input type="checkbox"> Documents de voyage et copies</label>
+<label><input type="checkbox"> Réservations et cartes hors ligne</label>
+<label><input type="checkbox"> Chargeur et adaptateur</label>
+<label><input type="checkbox"> Carnet et crayon</label>
+<label><input type="checkbox"> Vêtements adaptés à la météo</label>
+<label><input type="checkbox"> Gourde et sac de jour</label>
+</div></section>
+<section id="contact" class="split"><div><small>03 / Contact</small><h2>À votre tour</h2><p>Un village à découvrir, un trajet en train inoubliable ou une idée pour le prochain carnet ? Racontez-nous votre voyage.</p></div>
+<form action="contact.php" method="post">
+<label>Nom<input required name="nom" maxlength="100" autocomplete="name"></label>
+<label>Adresse e-mail<input required type="email" name="mail" maxlength="254" autocomplete="email"></label>
+<label>Message<textarea required name="message" rows="4" maxlength="4000"></textarea></label>
+<button class="cta">Envoyer →</button><p role="status"></p></form></section>
+</main><footer>Globe Trotter <a href="#accueil">Retour en haut ↑</a></footer>
+<dialog aria-labelledby="titre"><button class="close" aria-label="Fermer">×</button><img alt=""><article></article></dialog>
+</body></html>

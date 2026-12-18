@@ -1,0 +1,11 @@
+Globe Trotter
+Décompressez l’archive, puis ouvrez index.html avec JavaScript activé.
+Les quatre carnets sont des propositions éditoriales modifiables dans site.js.
+La liste est sauvegardée localement si le navigateur le permet.
+Le formulaire local ouvre la messagerie. Avant publication, validez le destinataire repris du site de 2017 (stevenchauvets@gmail.com dans site.js et contact.php). Sur serveur PHP 8, configurez mail(), une adresse d’expédition et une limitation des envois. Testez la réception avant mise en ligne.
+
+Photographies Unsplash
+Islande https://unsplash.com/photos/mIeze0zWyvA
+Maroc https://unsplash.com/photos/pN3s5UAV2io
+Madère https://unsplash.com/photos/X5vHyNKoVP4
+Norvège https://unsplash.com/photos/jaQxfo-o3tY
